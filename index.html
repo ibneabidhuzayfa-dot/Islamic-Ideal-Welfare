@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ইসলামিক আইডিয়াল ওয়েলফেয়ার</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120d06;--c1:#1d1509;--c2:#2a1e0c;--gold:#e8b931;--g2:#f7e08a;--tx:#f6ecd2;--mu:#b9a77c;--ln:rgba(232,185,49,.28);--g:linear-gradient(135deg,#f7e08a,#e8b931 45%,#a8730a);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:radial-gradient(circle at 50% -10%,#3a2a0a,#0b0803 60%) fixed;font-family:'Hind Siliguri',system-ui,sans-serif;color:var(--tx);display:flex;justify-content:center}
+#app{width:100%;max-width:440px;min-height:100vh;background:var(--bg);padding-bottom:88px;box-shadow:0 0 60px rgba(232,185,49,.15)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(18,13,6,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+header h1{flex:1;font-size:18px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+#back{display:none;background:none;border:1px solid var(--ln);color:var(--gold);width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer}
+#view{padding:16px}
+h3{font-size:16px;margin:20px 0 10px;color:var(--g2)}
+.brand{text-align:center;padding:10px 0 20px}.bis{font-family:Amiri,'Noto Naskh Arabic',serif;font-size:27px;color:var(--g2);margin-bottom:6px;direction:rtl}.brand svg{width:132px;height:auto;filter:drop-shadow(0 0 14px rgba(232,185,49,.45))}.brand h2{font-size:28px;line-height:1.3;margin-top:8px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}.brand p{color:var(--mu);font-size:14px;margin-top:4px}
+.sl{overflow:hidden;border-radius:22px;box-shadow:0 10px 30px rgba(232,185,49,.25)}
+.st{display:flex;transition:transform .6s}
+.sd{min-width:100%;padding:24px 20px;color:#2a1b00;position:relative;overflow:hidden;min-height:150px}
+.sd small{font-weight:500}.sd h2{font-size:23px;line-height:1.35;margin-top:4px}
+.sd:after{content:"☪";position:absolute;right:-8px;top:-26px;font-size:150px;opacity:.13}
+.dots{display:flex;gap:6px;justify-content:center;margin:10px 0}.dots i{width:7px;height:7px;border-radius:5px;background:#4a3a18;transition:.3s}.dots i.on{width:22px;background:var(--gold)}
+.sal{display:flex;gap:8px;overflow-x:auto;margin:6px 0}
+.sal div{flex:1;min-width:64px;text-align:center;background:var(--c1);border:1px solid var(--ln);border-radius:14px;padding:8px 4px;font-size:12px;color:var(--mu)}
+.sal b{display:block;color:var(--g2);font-size:14px}.sal .now{background:var(--g);color:#2a1b00;border:0}.sal .now b{color:#2a1b00}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:linear-gradient(160deg,var(--c2),var(--c1));border:1px solid var(--ln);border-radius:18px;padding:14px 4px;text-align:center;font:inherit;font-size:12.5px;cursor:pointer;color:var(--tx)}
+.tile i{display:block;font-style:normal;font-size:26px;margin-bottom:3px;filter:drop-shadow(0 0 6px rgba(232,185,49,.5))}.tile:active{transform:scale(.95)}
+.card{background:linear-gradient(160deg,var(--c2),var(--c1));border:1px solid var(--ln);border-radius:18px;padding:14px;margin-bottom:12px;position:relative}
+.card h4{font-size:15px;color:var(--g2);margin-bottom:3px}.card p{font-size:13.5px;color:var(--mu);line-height:1.6}
+.card.lead{background:var(--g);color:#2a1b00}.lead h4,.lead p{color:#2a1b00}
+.row{display:flex;align-items:center;gap:12px}.sp{justify-content:space-between}
+.av{width:56px;height:56px;border-radius:50%;background:var(--g);display:grid;place-items:center;font-weight:700;color:#2a1b00;font-size:22px;flex:none;border:3px solid rgba(255,255,255,.18)}
+.lead .av{background:#2a1b00;color:var(--g2)}
+.bl{position:absolute;top:10px;right:10px;background:#5a1111;color:#ffb4b4;border-radius:10px;padding:2px 9px;font-size:12px;font-weight:700}
+.tag{display:inline-block;border:1px solid var(--ln);color:var(--gold);border-radius:20px;padding:2px 10px;font-size:12px;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.stats div{text-align:center;background:var(--c1);border:1px solid var(--ln);border-radius:16px;padding:12px 4px;font-size:12px;color:var(--mu)}
+.stats b{display:block;font-size:22px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+input,textarea,select{width:100%;background:#0e0a04;border:1px solid var(--ln);border-radius:14px;padding:12px 14px;color:var(--tx);font:inherit;font-size:15px;margin-bottom:10px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.btn{width:100%;border:0;border-radius:16px;padding:13px;font:inherit;font-weight:700;font-size:16px;background:var(--g);color:#2a1b00;cursor:pointer;box-shadow:0 6px 20px rgba(232,185,49,.3);margin-bottom:10px}
+.btn.o{background:none;border:1px solid var(--gold);color:var(--gold);box-shadow:none}
+.chips{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.chip{border:1px solid var(--ln);background:var(--c1);color:var(--g2);border-radius:20px;padding:7px 15px;font:inherit;font-size:14px;cursor:pointer}.chip.on{background:var(--g);color:#2a1b00;border:0;font-weight:700}
+.bar{height:7px;background:#2d2210;border-radius:6px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--g)}
+.big{font-size:42px;font-weight:700;text-align:center;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.opt{display:block;width:100%;text-align:left;background:var(--c1);border:1px solid var(--ln);color:var(--tx);border-radius:14px;padding:13px;margin-bottom:9px;font:inherit;font-size:15px;cursor:pointer}
+.opt.ok{background:#14361c;border-color:#3fbf63}.opt.no{background:#431414;border-color:#d44}
+details{background:linear-gradient(160deg,var(--c2),var(--c1));border:1px solid var(--ln);border-radius:16px;padding:13px;margin-bottom:10px}
+summary{font-weight:600;color:var(--g2);cursor:pointer}details p{color:var(--mu);font-size:14px;margin-top:8px;line-height:1.6}
+.map{height:210px;border-radius:18px;border:1px solid var(--ln);margin-bottom:12px;position:relative;overflow:hidden;background:linear-gradient(90deg,transparent 48%,#4a3714 48% 52%,transparent 52%),linear-gradient(0deg,transparent 60%,#4a3714 60% 64%,transparent 64%),repeating-linear-gradient(45deg,#1d1509 0 14px,#241a0b 14px 28px);display:grid;place-items:center;font-size:52px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gal button{aspect-ratio:1;border:0;border-radius:16px;display:flex;align-items:flex-end;padding:12px;font:inherit;font-size:13px;font-weight:700;color:#2a1b00;cursor:pointer;text-align:left}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:20;padding:20px}#lb.on{display:grid}
+#lb div{width:100%;max-width:380px;aspect-ratio:1;border-radius:22px;display:grid;place-items:center;text-align:center;font-size:22px;font-weight:700;color:#2a1b00;padding:20px}
+nav{position:fixed;bottom:0;width:100%;max-width:440px;display:flex;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(18,13,6,.97);border-top:1px solid var(--ln);backdrop-filter:blur(10px);z-index:6}
+nav button{flex:1;background:none;border:0;color:var(--mu);font:inherit;font-size:11.5px;cursor:pointer}nav i{display:block;font-style:normal;font-size:21px}nav .on{color:var(--gold)}
+#toast{position:fixed;bottom:104px;left:50%;transform:translateX(-50%);background:var(--g);color:#2a1b00;padding:10px 18px;border-radius:20px;font-weight:600;opacity:0;transition:.3s;pointer-events:none;z-index:30;font-size:14px;white-space:nowrap}#toast.on{opacity:1}
+@media print{body{background:#fff}header,nav,.btn,.chips,input{display:none}.card{background:#fff;color:#000;border:1px solid #888;break-inside:avoid}.card h4,.card p{color:#000}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><header><button id="back" aria-label="পিছনে">‹</button><h1 id="ttl">ইসলামিক আইডিয়াল ওয়েলফেয়ার</h1></header><main id="view"></main></div>
+<nav id="nav"></nav><div id="lb"><div></div></div><div id="toast"></div>
+<script>
+var $=function(s){return document.querySelector(s)};
+var bn=function(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]})};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var MENU=[['members','👥','সদস্যবৃন্দ'],['quiz','🧠','ইসলামিক কুইজ'],['activities','🤲','সেবামূলক কার্যক্রম'],['qa','📖','প্রশ্ন-উত্তর'],['donate','💛','অনুদান'],['notice','🔔','নোটিস'],['feedback','💬','মতামত'],['about','🕌','আমাদের পরিচিতি'],['contact','📞','যোগাযোগ'],['map','📍','গুগল ম্যাপ'],['gallery','🖼️','ছবি ও স্মৃতি'],['zakat','🧮','যাকাত হিসাব']];
+var NAV=[['home','🏠','হোম'],['quiz','🧠','কুইজ'],['donate','💛','অনুদান'],['members','👥','সদস্য'],['more','☰','আরও']];
+var TT={home:'ইসলামিক আইডিয়াল ওয়েলফেয়ার',more:'সব সেবা'};MENU.forEach(function(m){TT[m[0]]=m[2]});
+var MB=[['মাওলানা আব্দুর রহমান','সভাপতি','০১৭০০-০০০০০১','A+',1],['মুহাম্মদ ইব্রাহিম','সাধারণ সম্পাদক','০১৭০০-০০০০০২','B+',1],['হাফেজ ইউসুফ আলী','কোষাধ্যক্ষ','০১৭০০-০০০০০৩','O+',1],['আয়েশা সিদ্দিকা','সদস্য','০১৭০০-০০০০০৪','AB+'],['ওমর ফারুক','সদস্য','০১৭০০-০০০০০৫','O-'],['সালমান হাসান','সদস্য','০১৭০০-০০০০০৬','A-'],['আব্দুল্লাহ আল মামুন','সদস্য','০১৭০০-০০০০০৭','B+'],['ফাতেমা খাতুন','সদস্য','০১৭০০-০০০০০৮','O+']];
+var DON=[['আব্দুল্লাহ',10000,'যাচাইকৃত'],['ফাতেমা খাতুন',5000,'যাচাইকৃত'],['নাম প্রকাশে অনিচ্ছুক',20000,'যাচাইকৃত']];
+var QZ={'ঈমান':[['ইসলামের স্তম্ভ কয়টি?',['৩টি','৫টি','৭টি','৪টি'],1],['ঈমানের মৌলিক বিষয় কয়টি?',['৪টি','৫টি','৬টি','৭টি'],2],['শেষ নবী কে?',['ঈসা (আ.)','মূসা (আ.)','ইবরাহীম (আ.)','মুহাম্মদ (সা.)'],3]],'কুরআন':[['কুরআনে মোট সূরা কয়টি?',['১১৪টি','১১০টি','১২০টি','৯৯টি'],0],['প্রথম ওহী কোন সূরার?',['ফাতিহা','বাকারা','আলাক','ইখলাস'],2],['কুরআনের দীর্ঘতম সূরা কোনটি?',['আলে ইমরান','বাকারা','নিসা','মায়িদা'],1]],'নামাজ-রোজা':[['দৈনিক ফরজ নামাজ কয়টি?',['৩টি','৪টি','৫টি','৬টি'],2],['রোজা কোন মাসে ফরজ?',['শাবান','রমজান','শাওয়াল','রজব'],1],['যাকাতের হার কত?',['১০%','৫%','১%','২.৫%'],3]]};
+var SL=[['আসসালামু আলাইকুম','সেবার মাধ্যমে আল্লাহর সন্তুষ্টি','linear-gradient(135deg,#f7e08a,#e8b931,#a8730a)'],['রক্তদান ও স্বাস্থ্যসেবা','জীবন বাঁচাতে আপনিও এগিয়ে আসুন','linear-gradient(135deg,#fff0b0,#d9a441,#8a5a05)'],['শীতবস্ত্র বিতরণ','অসহায়ের পাশে দাঁড়ান, অনুদান দিন','linear-gradient(135deg,#f2cf66,#c98f12,#7a4d04)']];
+var AC=[['শীতবস্ত্র বিতরণ','৫০০ অসহায় পরিবারের মাঝে কম্বল বিতরণ।','চলমান',72],['বিনামূল্যে মেডিকেল ক্যাম্প','২০০ জন রোগীকে চিকিৎসা ও ওষুধ দেওয়া হয়েছে।','সম্পন্ন',100],['ইফতার আয়োজন','রমজানে প্রতিদিন দুস্থদের ইফতার বিতরণ।','সম্পন্ন',100],['রক্তদান কর্মসূচি','জরুরি রোগীদের জন্য স্বেচ্ছায় রক্তদান।','চলমান',45]];
+var AL=[['ইফতার মাহফিল','#f7e08a'],['মেডিকেল ক্যাম্প','#e8b931'],['শীতবস্ত্র বিতরণ','#d9a441'],['বার্ষিক সভা','#f2cf66'],['রক্তদান','#e0a82e'],['কুরআন প্রতিযোগিতা','#f9e9a0']];
+var BR='<div class="brand"><div class="bis">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset=".5" stop-color="#e8b931"/><stop offset="1" stop-color="#a8730a"/></linearGradient></defs><path d="M38 142V92C38 58 84 50 100 8c16 42 62 50 62 84v50" fill="none" stroke="url(#lg)" stroke-width="4.5" stroke-linejoin="round"/><path d="M104 26a15 15 0 1 0 0 26a11 11 0 1 1 0-26z" fill="url(#lg)"/><circle cx="117" cy="34" r="3" fill="url(#lg)"/><g fill="#fff6d8"><path d="M66 128Q66 88 100 82Q134 88 134 128z"/><rect x="50" y="96" width="10" height="32" rx="2"/><rect x="140" y="96" width="10" height="32" rx="2"/><path d="M55 80l-6 16h12zM145 80l-6 16h12z"/><rect x="98" y="70" width="4" height="10"/></g><path d="M36 144Q68 130 100 146Q132 130 164 144v8Q132 140 100 156Q68 140 36 152z" fill="#fff6d8"/><path d="M16 164Q100 146 184 164Q100 158 16 164z" fill="url(#lg)"/></svg><h2>ইসলামিক আইডিয়াল ওয়েলফেয়ার</h2><p>সেবাই আমাদের ব্রত</p></div>';
+var cur='home',hist=[],tt,sl,qs,qi,sc,tm,qcat,fm='সব',fa='সব';
+
+function card(t,p,tag){return '<div class="card"><h4>'+t+'</h4><p>'+p+'</p>'+(tag?'<span class="tag">'+tag+'</span>':'')+'</div>'}
+function grid(a){return '<div class="grid">'+a.map(function(m){return '<button class="tile" data-go="'+m[0]+'"><i>'+m[1]+'</i>'+m[2]+'</button>'}).join('')+'</div>'}
+var P={
+home:function(){return BR+'<div class="sl"><div class="st" id="st">'+SL.map(function(s){return '<div class="sd" style="background:'+s[2]+'"><small>'+s[0]+'</small><h2>'+s[1]+'</h2></div>'}).join('')+'</div></div><div class="dots" id="dots">'+SL.map(function(_,i){return '<i'+(i?'':' class="on"')+'></i>'}).join('')+'</div>'+
+'<div class="sal"><div>ফজর<b>৫:০৮</b></div><div>যোহর<b>১২:০৫</b></div><div class="now">আসর<b>৩:৫২</b></div><div>মাগরিব<b>৫:২৯</b></div><div>ইশা<b>৬:৪৫</b></div></div>'+
+'<div class="card lead" style="margin-top:12px"><h4>আজকের আয়াত</h4><p>“তোমরা সৎকর্ম ও তাকওয়ার কাজে একে অপরকে সহযোগিতা করো।” — সূরা মায়িদা ২</p></div>'+
+'<div class="stats"><div><b>৪৫০+</b>সদস্য</div><div><b>১২০+</b>প্রকল্প</div><div><b>৩৮৫K</b>অনুদান ৳</div></div><h3>সেবাসমূহ</h3>'+grid(MENU)+'<h3>সর্বশেষ নোটিস</h3>'+card('মাসিক সভার বিজ্ঞপ্তি','আগামী শুক্রবার জুমার পর কার্যালয়ে সভা।','০৫ ডিসেম্বর')},
+more:function(){return grid(MENU)},
+members:function(){var g=['সব'].concat(MB.map(function(m){return m[3]}).filter(function(v,i,a){return a.indexOf(v)==i}));
+return '<input id="mq" placeholder="নাম, পদবী বা রক্তের গ্রুপ খুঁজুন…"><div class="chips" data-s="m">'+g.map(function(x){return '<button class="chip'+(x==fm?' on':'')+'" data-f="'+x+'">'+x+'</button>'}).join('')+'</div><div class="row" style="margin-bottom:12px"><button class="btn" data-act="csv" style="margin:0">⬇ ডাউনলোড</button><button class="btn o" data-act="print" style="margin:0">🖨 PDF</button></div><p id="mc" style="color:var(--mu);font-size:13px;margin-bottom:10px"></p><div id="ml"></div>'},
+quiz:function(){return '<p style="color:var(--mu);margin-bottom:12px">ক্যাটাগরি বেছে নিন, প্রতি প্রশ্নে ১৫ সেকেন্ড সময়।</p>'+Object.keys(QZ).map(function(k){return '<button class="btn" data-cat="'+k+'">'+k+'</button>'}).join('')+'<h3>🏆 লিডারবোর্ড</h3>'+[['আব্দুল্লাহ','৯/৯'],['ফাতেমা','৮/৯'],['ওমর ফারুক','৭/৯']].map(function(r,i){return '<div class="card row sp"><span>'+['🥇','🥈','🥉'][i]+' '+r[0]+'</span><b style="color:var(--gold)">'+r[1]+'</b></div>'}).join('')},
+activities:function(){return '<div class="chips" data-s="a">'+['সব','চলমান','সম্পন্ন'].map(function(x){return '<button class="chip'+(x==fa?' on':'')+'" data-f="'+x+'">'+x+'</button>'}).join('')+'</div>'+AC.filter(function(a){return fa=='সব'||a[2]==fa}).map(function(a){return '<div class="card"><h4>'+a[0]+'</h4><p>'+a[1]+'</p><div class="bar"><i style="width:'+a[3]+'%"></i></div><span class="tag">'+a[2]+' • '+bn(a[3])+'%</span></div>'}).join('')},
+qa:function(){return [['তায়াম্মুম কখন জায়েজ?','পানি না পাওয়া গেলে বা ব্যবহারে ক্ষতির আশঙ্কা থাকলে তায়াম্মুম করা যায়।'],['যাকাত কত শতাংশ দিতে হয়?','নিসাব পরিমাণ সম্পদে এক বছর পূর্ণ হলে ২.৫% যাকাত ফরজ।'],['জুমার নামাজ কাদের ওপর ফরজ?','প্রাপ্তবয়স্ক, সুস্থ, মুকিম পুরুষের ওপর।']].map(function(q){return '<details><summary>'+q[0]+'</summary><p>'+q[1]+' <span class="tag">যাচাইকৃত</span></p></details>'}).join('')+'<h3>নতুন প্রশ্ন করুন</h3><textarea rows="3" placeholder="আপনার প্রশ্ন লিখুন…"></textarea><button class="btn" data-act="sent" data-m="প্রশ্ন পাঠানো হয়েছে">প্রশ্ন পাঠান</button>'},
+donate:function(){return '<div class="card"><p style="text-align:center">সংগৃহীত অনুদান</p><div class="big">৳ ৩,৮৫,০০০</div><div class="bar"><i style="width:77%"></i></div><p style="text-align:center">লক্ষ্যমাত্রা ৳ ৫,০০,০০০</p></div>'+
+'<div class="chips" data-s="d">'+[500,1000,2000,5000].map(function(v){return '<button class="chip" data-amt="'+v+'">৳ '+bn(v)+'</button>'}).join('')+'</div><input id="dn" placeholder="আপনার নাম"><input id="da" type="number" placeholder="পরিমাণ (টাকা)"><select><option>বিকাশ</option><option>নগদ</option><option>ব্যাংক</option></select><input placeholder="ট্রানজেকশন আইডি">'+
+'<div class="card"><h4>বিকাশ / নগদ (পার্সোনাল)</h4><p>০১৭XX-XXXXXX</p><button class="btn o" data-act="copy" style="margin:10px 0 0;padding:9px">নম্বর কপি করুন</button></div><button class="btn" data-act="don">অনুদান জমা দিন</button>'+
+'<h3>আয়-ব্যয়ের হিসাব</h3><div class="card"><p>মোট আয় ৳ ৩,৮৫,০০০</p><div class="bar"><i style="width:100%"></i></div><p>মোট ব্যয় ৳ ২,৯০,০০০</p><div class="bar"><i style="width:75%"></i></div><p>অবশিষ্ট ৳ ৯৫,০০০</p></div><h3>সম্মানিত দাতাগণ</h3><div id="dl"></div>'},
+notice:function(){return card('মাসিক সভার বিজ্ঞপ্তি','আগামী শুক্রবার জুমার পর কার্যালয়ে সভা অনুষ্ঠিত হবে।','০৫ ডিসেম্বর')+card('শীতবস্ত্র সংগ্রহ','পুরাতন ও নতুন শীতবস্ত্র জমা দেওয়ার শেষ তারিখ ২০ ডিসেম্বর।','০১ ডিসেম্বর')+card('রক্তদাতা নিবন্ধন','নতুন রক্তদাতারা সদস্য পেজ থেকে যোগাযোগ করুন।','২৮ নভেম্বর')},
+feedback:function(){return '<input placeholder="আপনার নাম"><textarea rows="6" placeholder="আপনার মতামত বা পরামর্শ লিখুন…"></textarea><button class="btn" data-act="sent" data-m="মতামত পাঠানো হয়েছে">পাঠিয়ে দিন</button>'},
+about:function(){return card('আমাদের উদ্দেশ্য','ইসলামী মূল্যবোধে দ্বীনি শিক্ষা বিস্তার, অসহায় মানুষের পাশে দাঁড়ানো এবং আদর্শ সমাজ গঠন।')+card('আমাদের লক্ষ্য','শিক্ষা, স্বাস্থ্য ও খাদ্য সহায়তার মাধ্যমে প্রতিটি পরিবারে স্বস্তি পৌঁছে দেওয়া।')+card('আমাদের ইতিহাস','একদল তরুণের উদ্যোগে শুরু হয়ে আজ শতাধিক সেবা প্রকল্পে আমরা সক্রিয়।')+card('কমিটি','সভাপতি, সাধারণ সম্পাদক, কোষাধ্যক্ষসহ ১১ সদস্যের কার্যনির্বাহী কমিটি।')},
+contact:function(){return card('📞 ফোন','০১৭XX-XXXXXX')+card('✉️ ইমেইল','info@example.com')+'<button class="btn" data-act="sent" data-m="হোয়াটসঅ্যাপ খুলছে…">হোয়াটসঅ্যাপে মেসেজ</button><button class="btn o" data-act="sent" data-m="ফেসবুক পেজ খুলছে…">ফেসবুক পেজ</button>'},
+map:function(){return '<div class="map">📍</div>'+card('আমাদের কার্যালয়','ঠিকানা এখানে বসবে, থানা, জেলা।')+'<button class="btn" data-act="maps">গুগল ম্যাপে দিকনির্দেশ</button>'},
+gallery:function(){return '<div class="gal">'+AL.map(function(a,i){return '<button data-lb="'+i+'" style="background:linear-gradient(145deg,'+a[1]+',#8a5a05)">'+a[0]+'</button>'}).join('')+'</div>'},
+zakat:function(){return '<p style="color:var(--mu);margin-bottom:12px">সব অঙ্ক টাকায় লিখুন।</p>'+['নগদ ও ব্যাংকে জমা','সোনা-রুপার বাজারমূল্য','ব্যবসার পণ্য ও অন্যান্য সম্পদ','ঋণ ও দেনা (বাদ যাবে)'].map(function(p,i){return '<input class="z" type="number" placeholder="'+p+'">'}).join('')+'<button class="btn" data-act="zk">হিসাব করুন</button><div class="card lead" id="zr" style="display:none;text-align:center"></div>'}
+};
+function go(p,back){clearInterval(tt);clearInterval(sl);if(!back&&cur!==p)hist.push(cur);cur=p;
+ $('#view').innerHTML=P[p]();$('#ttl').textContent=TT[p];$('#back').style.display=p=='home'?'none':'block';document.querySelector('header').style.display=p=='home'?'none':'flex';
+ document.querySelectorAll('#nav button').forEach(function(b){b.classList.toggle('on',b.dataset.go==p)});
+ if(p=='members')mlist();if(p=='donate')dlist();if(p=='home')slide();window.scrollTo(0,0)}
+function slide(){var i=0;sl=setInterval(function(){var s=$('#st');if(!s){clearInterval(sl);return}i=(i+1)%SL.length;s.style.transform='translateX(-'+i*100+'%)';document.querySelectorAll('#dots i').forEach(function(d,k){d.classList.toggle('on',k==i)})},3500)}
+function mfil(){var q=($('#mq')?$('#mq').value:'').trim().toLowerCase();return MB.filter(function(m){return(fm=='সব'||m[3]==fm)&&(m[0]+m[1]+m[3]).toLowerCase().indexOf(q)>-1})}
+function mlist(){var d=mfil();$('#mc').textContent='মোট '+bn(d.length)+' জন সদস্য';$('#ml').innerHTML=d.map(function(m){return '<div class="card row'+(m[4]?' lead':'')+'" style="padding:16px"><span class="bl">'+m[3]+'</span><div class="av">'+esc(m[0].charAt(0))+'</div><div><h4 style="font-size:17px">'+esc(m[0])+'</h4><p style="font-weight:500">'+m[1]+'</p><p>📞 '+m[2]+'</p></div></div>'}).join('')||'<p style="text-align:center;color:var(--mu)">কোনো সদস্য পাওয়া যায়নি</p>'}
+function dlist(){$('#dl').innerHTML=DON.map(function(d){return '<div class="card row sp"><div><h4>'+esc(d[0])+'</h4><p>৳ '+bn(d[1])+'</p></div><span class="tag">'+d[2]+'</span></div>'}).join('')}
+function toast(t){var x=$('#toast');x.textContent=t;x.classList.add('on');setTimeout(function(){x.classList.remove('on')},2000)}
+function qStart(c){qcat=c;qs=QZ[c];qi=0;sc=0;qShow()}
+function qShow(){clearInterval(tt);var v=$('#view');
+ if(qi>=qs.length){v.innerHTML='<div class="card" style="text-align:center"><p>'+qcat+' — আপনার স্কোর</p><div class="big">'+bn(sc)+'/'+bn(qs.length)+'</div><p>'+(sc>=qs.length-1?'মাশাআল্লাহ! চমৎকার।':'আরও চেষ্টা করুন, ইনশাআল্লাহ।')+'</p></div><button class="btn" data-cat="'+qcat+'">আবার খেলুন</button><button class="btn o" data-go="quiz">ক্যাটাগরিতে ফিরুন</button>';return}
+ var q=qs[qi];tm=15;v.innerHTML='<div class="row sp"><span style="color:var(--mu)">প্রশ্ন '+bn(qi+1)+'/'+bn(qs.length)+'</span><b id="tm" style="color:var(--gold)">⏱ ১৫</b></div><div class="bar"><i style="width:'+(qi/qs.length*100)+'%"></i></div><h3 style="font-size:19px;margin-top:6px">'+q[0]+'</h3>'+q[1].map(function(o,i){return '<button class="opt" data-o="'+i+'">'+o+'</button>'}).join('');
+ tt=setInterval(function(){tm--;var e=$('#tm');if(!e){clearInterval(tt);return}e.textContent='⏱ '+bn(tm);if(tm<=0)qAns(-1)},1000)}
+function qAns(i){clearInterval(tt);var q=qs[qi];document.querySelectorAll('.opt').forEach(function(b,k){b.dataset.d=1;if(k==q[2])b.classList.add('ok');else if(k==i)b.classList.add('no')});if(i==q[2])sc++;setTimeout(function(){qi++;qShow()},900)}
+document.addEventListener('click',function(e){var t=e.target,b;
+ if(b=t.closest('[data-go]'))return go(b.dataset.go);
+ if(b=t.closest('[data-cat]'))return qStart(b.dataset.cat);
+ if(b=t.closest('.opt')){if(!b.dataset.d)qAns(+b.dataset.o);return}
+ if(b=t.closest('[data-amt]')){$('#da').value=b.dataset.amt;b.parentNode.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b)});return}
+ if(b=t.closest('.chip[data-f]')){var s=b.parentNode.dataset.s;if(s=='m'){fm=b.dataset.f;go('members',1)}else{fa=b.dataset.f;go('activities',1)}return}
+ if(b=t.closest('[data-lb]')){var a=AL[b.dataset.lb],l=$('#lb');l.firstChild.style.background='linear-gradient(145deg,'+a[1]+',#8a5a05)';l.firstChild.textContent=a[0]+' (এখানে ছবি বসবে)';l.classList.add('on');return}
+ if(t.id=='lb'||t.parentNode.id=='lb'){$('#lb').classList.remove('on');return}
+ if(!(b=t.closest('[data-act]')))return;var a=b.dataset.act;
+ if(a=='sent'){var x=document.querySelector('#view textarea');if(x)x.value='';toast(b.dataset.m)}
+ if(a=='copy')toast('নম্বর কপি হয়েছে');
+ if(a=='maps')window.open('https://www.google.com/maps','_blank');
+ if(a=='print')window.print();
+ if(a=='don'){var n=$('#dn').value.trim()||'নাম প্রকাশে অনিচ্ছুক',m=+$('#da').value;if(!m)return toast('পরিমাণ লিখুন');DON.unshift([n,m,'যাচাই চলছে']);dlist();toast('জাযাকাল্লাহু খাইরান, অনুদান জমা হয়েছে')}
+ if(a=='zk'){var z=[].map.call(document.querySelectorAll('.z'),function(i){return +i.value||0}),net=z[0]+z[1]+z[2]-z[3],r=$('#zr');r.style.display='block';r.innerHTML=net>0?'<p>আপনার নিট সম্পদ ৳ '+bn(net.toLocaleString('en-IN'))+'</p><div class="big" style="color:#2a1b00;background:none;-webkit-text-fill-color:#2a1b00">৳ '+bn((net*0.025).toLocaleString('en-IN'))+'</div><p>যাকাত (২.৫%), নিসাব পূর্ণ হলে প্রযোজ্য</p>':'<p>হিসাবের জন্য সম্পদ লিখুন</p>'}
+ if(a=='csv'){var rows=[['ক্রম','নাম','পদবী','মোবাইল','রক্তের গ্রুপ']].concat(mfil().map(function(m,i){return[i+1,m[0],m[1],m[2],m[3]]})),c='\ufeff'+rows.map(function(r){return r.map(function(v){return '"'+v+'"'}).join(',')}).join('\r\n'),l=document.createElement('a');l.href=URL.createObjectURL(new Blob([c],{type:'text/csv;charset=utf-8'}));l.download='সদস্য-তালিকা.csv';document.body.appendChild(l);l.click();l.remove();toast('ডাউনলোড শুরু হয়েছে')}});
+document.addEventListener('input',function(e){if(e.target.id=='mq')mlist()});
+$('#back').onclick=function(){go(hist.pop()||'home',1)};
+$('#nav').innerHTML=NAV.map(function(n){return '<button data-go="'+n[0]+'"><i>'+n[1]+'</i>'+n[2]+'</button>'}).join('');
+go('home');
+</script>
+</body>
+</html>
